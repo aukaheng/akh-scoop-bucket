@@ -1,13 +1,12 @@
 {
-  "homepage": "http://www.brianapps.net/sizer4/",
-  "version": "673",
-  "hash": "FBE673A5D5357BE80D3FAD60878AD1CD19B07B45EDF3232CA9F02B226D8B9891",
-  "url": "http://www.brianapps.net/sizer4/sizer4_dev673.zip",
-  "bin": "sizer.exe",
-  "shortcuts": [
-    [
-      "sizer.exe",
-      "Sizer"
+    "version": "684",
+    "hash": "E50E5D0C0935DC1BDCFAD5602C669F41F1C6C7D59017502CDD47E5594D217AEC",
+    "url": "https://www.brianapps.net/sizer4/sizer4_dev684.zip",
+    "bin": "sizer.exe",
+    "shortcuts": [
+        [
+            "sizer.exe",
+            "Sizer"
+        ]
     ]
-  ]
 }
