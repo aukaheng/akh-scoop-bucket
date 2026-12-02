@@ -1,33 +1,26 @@
 {
-  "version": "24556",
-  "description": "Free PDF, eBook reader.",
-  "homepage": "https://www.sumatrapdfreader.org/prerelease.html",
-  "architecture": {
-    "64bit": {
-      "url": "https://www.sumatrapdfreader.org/dl/prerel/24556/SumatraPDF-prerel-64.exe",
-      "hash": "4AC83C44372C890008B86E1E8D1945B9032E13A79DEE710AD754EB33058410E2"
-    }
-  },
-  "pre_install": [
-    "$file = 'SumatraPDF-settings.txt'",
-    "if (-not (Test-Path \"$persist_dir\\$file\")) {",
-    "    Write-Host 'File' $file 'does not exists. Creating.' -f Yellow",
-    "    $CONT = @('CheckForUpdates = false')",
-    "    Set-Content \"$dir\\$file\" ($CONT -join \"`r`n\") -Encoding Ascii",
-    "}"
-  ],
-  "bin": [
-    [
-      "SumatraPDF-prerel-64.exe",
-      "SumatraPDF"
-    ]
-  ],
-  "shortcuts": [
-    [
-      "SumatraPDF-prerel-64.exe",
-      "SumatraPDF"
-    ]
-  ],
-  "persist": "SumatraPDF-settings.txt",
-  "notes": ""
+    "version": "25783",
+    "url": "https://www.sumatrapdfreader.org/dl/prerel/25783/SumatraPDF-prerel-64.exe",
+    "hash": "04C2D0FCE195B9B4234C8974603455DA28F34CF69BD1A0F35E9207DCE584B1AB",
+    "pre_install": [
+        "$file = 'SumatraPDF-settings.txt'",
+        "if (-not (Test-Path \"$persist_dir\\$file\")) {",
+        "    Write-Host 'File' $file 'does not exists. Creating.' -f Yellow",
+        "    $CONT = @('CheckForUpdates = false')",
+        "    Set-Content \"$dir\\$file\" ($CONT -join \"`r`n\") -Encoding Ascii",
+        "}"
+    ],
+    "bin": [
+        [
+            "SumatraPDF-prerel-64.exe",
+            "SumatraPDF"
+        ]
+    ],
+    "shortcuts": [
+        [
+            "SumatraPDF-prerel-64.exe",
+            "SumatraPDF"
+        ]
+    ],
+    "persist": "SumatraPDF-settings.txt"
 }
